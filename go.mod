@@ -72,3 +72,5 @@ require (
 	google.golang.org/protobuf v1.30.0 // indirect
 	gotest.tools/v3 v3.5.1 // indirect
 )
+
+replace golang.org/x/crypto v0.2.0 => patch.socket.dev/gopatch/4622ed77-f383-4b2f-a58f-62499d061051 v0.2.0-socketpatch.1
